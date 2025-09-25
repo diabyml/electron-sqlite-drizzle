@@ -1,0 +1,31 @@
+<svg width="256" height="256" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg">
+  <!-- Windows-style background -->
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0078D4"/>
+      <stop offset="100%" stop-color="#106EBE"/>
+    </linearGradient>
+    <linearGradient id="checkGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F0F0F0"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="256" height="256" rx="20" fill="url(#bgGradient)"/>
+  
+  <!-- Windows logo inspiration -->
+  <rect x="64" y="64" width="128" height="128" rx="15" fill="white" fill-opacity="0.2"/>
+  
+  <!-- Checkmark symbol -->
+  <g transform="translate(78, 78) scale(3.5)">
+    <path d="M10,18 L4,12 L2,14 L10,22 L30,2 L28,0 Z" fill="url(#checkGradient)"/>
+  </g>
+  
+  <!-- List items representation -->
+  <g fill="white" fill-opacity="0.9">
+    <rect x="70" y="100" width="60" height="4" rx="2"/>
+    <rect x="70" y="115" width="45" height="4" rx="2"/>
+    <rect x="70" y="130" width="55" height="4" rx="2"/>
+  </g>
+</svg>
